@@ -10,10 +10,9 @@ This repository contains some of those projects.
 
 # Featured Projects
 1) Measuring “BEL GIOCO” effectiveness in the 2021/2022 SERIE A season through the use of composite index
-2) 
-3) 
-4)
-5) 
+2) Applying Social Network metrics to passing network in order to discover the opponent's play style an how it changes during the match 
+3)
+
 
 # Contacts
 Email:francescopepe19@hotmail.it
