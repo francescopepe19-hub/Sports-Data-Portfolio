@@ -9,13 +9,13 @@ Passionate about sports and sports journalism, I've developed some small project
 This repository contains some of those projects.
 
 # Featured Projects
-1) 
+1) Measuring “BEL GIOCO” effectiveness in the 2021/2022 SERIE A season through the use of composite index
 2) 
 3) 
 4)
 5) 
 
 # Contacts
-Email:
-LinkedIn:
+Email:francescopepe19@hotmail.it
+LinkedIn: www.linkedin.com/in/francesco-pepe-83334022a
 
