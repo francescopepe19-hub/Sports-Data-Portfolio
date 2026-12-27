@@ -5,6 +5,7 @@
 **CASE STUDY**: measuring a Serie A 2021/2022 "bel gioco" index and comparing it to the final table
 
 **APPROACH**: 
+
               - Selecting statistical indicators that reflect an attractive style of play.
 
               - Defining the weight and polarity of each indicator.
@@ -43,4 +44,5 @@
 6) Conclusions and Future Developments
 
 EXT 1 – Correlation between Squad Value, Actual League Position and "Bel Gioco"
+
 EXT 2 – Squad Value, Actual League Position and "Bel Gioco": A Linear Regression Model
